@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="#1E293B"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="3dp"
+        android:paddingEnd="3dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="30dp"
+            android:layout_height="32dp"
+            android:backgroundTint="#334155"
+            android:padding="0dp"
+            android:text="◀"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnReload"
+            android:layout_width="30dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:backgroundTint="#334155"
+            android:padding="0dp"
+            android:text="↻"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvUrl"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:background="#0F172A"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:singleLine="true"
+            android:text="https://muse.ai/business"
+            android:textColor="#93C5FD"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btnCreate"
+            android:layout_width="48dp"
+            android:layout_height="32dp"
+            android:backgroundTint="#059669"
+            android:padding="0dp"
+            android:text="Create"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBiz"
+            android:layout_width="42dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:backgroundTint="#2563EB"
+            android:padding="0dp"
+            android:text="Muse"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="34dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:backgroundTint="#DC2626"
+            android:padding="0dp"
+            android:text="Clr"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:max="100"
+        android:progressTint="#3B82F6"
+        android:visibility="gone" />
+
+    <!-- Per-Tab Container hosting WebView + Floating Pill + Inline Google Lens + Code Chip -->
+    <FrameLayout
+        android:id="@+id/webViewContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <WebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </FrameLayout>
+
+</LinearLayout>

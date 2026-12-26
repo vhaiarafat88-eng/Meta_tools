@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnBack
+id btnBiz
+id btnClear
+id btnCreate
+id btnReload
+id progressBar
+id tvUrl
+id webView
+id webViewContainer
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+raw photo
+raw photo1
+raw photo2
+string app_name
+style AppTheme
+style Base.AppTheme
+xml backup_rules
+xml data_extraction_rules
